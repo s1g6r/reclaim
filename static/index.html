@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Reclaim — lost things, found families</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <svg class="brand-tag" viewBox="0 0 28 28" aria-hidden="true">
+      <path d="M3 12 L12 3 h10 a3 3 0 0 1 3 3 v10 L16 25 a3 3 0 0 1-4.2 0 L3 16.2 A3 3 0 0 1 3 12 Z" fill="var(--ticket)"/>
+      <circle cx="19.5" cy="8.5" r="2.4" fill="var(--paper)"/>
+    </svg>
+    <div>
+      <div class="brand-name">Reclaim</div>
+      <div class="brand-school" id="school-name">&nbsp;</div>
+    </div>
+  </div>
+  <div class="role-switch" role="tablist" aria-label="Mode">
+    <button id="role-parent" class="role active" role="tab" aria-selected="true">Families</button>
+    <button id="role-office" class="role" role="tab" aria-selected="false">Front office</button>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs"></nav>
+
+<main id="view" class="view" aria-live="polite"></main>
+
+<div id="modal-root"></div>
+<div id="toast" class="toast" role="status"></div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
